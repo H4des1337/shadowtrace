@@ -174,11 +174,11 @@ This tool only accesses **publicly available information** using public APIs and
 
 ## 👤 Author
 
-**[Your Name]**
+**H4des1337**
 Cybersecurity enthusiast | OSINT | Ethical Hacking
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [yourprofile](https://linkedin.com/in/yourprofile)
+- GitHub: [@Rishabraju](https://github.com/h4des1337)
+- LinkedIn: [Rishabraju](https://www.linkedin.com/in/rishab-raju-624160329/)
 
 ---
 
